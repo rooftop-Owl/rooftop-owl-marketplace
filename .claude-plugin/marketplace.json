@@ -49,12 +49,12 @@
       "source": {
         "source": "url",
         "url": "https://github.com/rooftop-Owl/dart-harness.git",
-        "sha": "19a0d03b9c92cb9280e371c589b810163ac4e272"
+        "sha": "f59d126f4f27b573281ceb239a216c6dfe23d010"
       },
       "description": "SOTA skills and agents for DART ensemble data assimilation, Fortran development, WRF-Chem integration, and atmospheric science workflows.",
       "category": "scientific-research",
       "homepage": "https://github.com/rooftop-Owl/dart-harness",
-      "version": "1.14.7"
+      "version": "1.14.8"
     },
     {
       "name": "climada-harness",
