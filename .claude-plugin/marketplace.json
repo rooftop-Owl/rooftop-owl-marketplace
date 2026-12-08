@@ -157,12 +157,12 @@
       "source": {
         "source": "url",
         "url": "https://github.com/rooftop-Owl/ml-research-harness.git",
-        "sha": "e5f4bc52777ab36cc5b5fb30993d70dfb2406396"
+        "sha": "f6ee45c63c590a89e751bd298dfe64bd9807a252"
       },
       "description": "Science-driven methodological support for scientific machine-learning research: a problem fingerprint that reconstructs the scientific problem before methods are chosen, a growing capability vocabulary, a capability-primitive-family mechanism index, a method discovery workflow that searches by mathematical structure and routes information deficits away from architectures, an architecture synthesis workflow that writes candidate models as equations and tests them against prior art and interference, eleven quote-checked method cards, a pre-data evaluation checklist, a figure atlas with a tested drawing module and example gallery, a guarded experiment loop, ledger and preflight tools, and an independent design reviewer; project values come from a per-project binding file.",
       "category": "scientific-research",
       "homepage": "https://github.com/rooftop-Owl/ml-research-harness",
-      "version": "0.6.7"
+      "version": "0.6.8"
     }
   ]
 }
