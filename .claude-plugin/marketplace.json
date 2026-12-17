@@ -13,12 +13,12 @@
       "source": {
         "source": "url",
         "url": "https://github.com/rooftop-Owl/astraea.git",
-        "sha": "0733127ef0bf8de6f4b066d4eaa64e0e1cd22d8e"
+        "sha": "3dac8bf3a9fb26d0b034523b410292146df85732"
       },
       "description": "Orchestration kernel for Claude Code — multi-agent delegation, institutional memory, governance rules, cross-session continuity, and a 3-MCP-server stack (GitNexus, DeepWiki, QMD) for codebase intelligence and knowledge retrieval.",
       "category": "developer-tools",
       "homepage": "https://github.com/rooftop-Owl/astraea",
-      "version": "0.4.6"
+      "version": "0.4.7"
     },
     {
       "name": "skill-factory",
