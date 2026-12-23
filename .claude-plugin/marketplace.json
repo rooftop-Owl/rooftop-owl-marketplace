@@ -157,12 +157,12 @@
       "source": {
         "source": "url",
         "url": "https://github.com/rooftop-Owl/ml-research-harness.git",
-        "sha": "0f298e83e3b4e91f1fc7b94d455a6365b007f411"
+        "sha": "b40099d4c687029104656014253daf9409b4a916"
       },
-      "description": "Science-driven methodological support for scientific machine-learning research: a problem fingerprint that reconstructs the scientific problem before methods are chosen, a growing capability vocabulary, a capability-primitive-family mechanism index, a method discovery workflow that searches by mathematical structure and routes information deficits away from architectures, an architecture synthesis workflow that writes candidate models as equations and tests them against prior art and interference, eleven quote-checked method cards, a pre-data evaluation checklist, a figure atlas with a tested drawing module and example gallery, a guarded experiment loop, ledger, preflight and record-search tools, a push hook that requires a code review of model and analysis code, a harvest skill that collects improvements before each release, and an independent design reviewer; project values come from a per-project binding file.",
+      "description": "Science-driven methodological support for scientific machine-learning research: a problem fingerprint that reconstructs the scientific problem before methods are chosen, a growing capability vocabulary, a capability-primitive-family mechanism index, a method discovery workflow that searches by mathematical structure and routes information deficits away from architectures, an architecture synthesis workflow that writes candidate models as equations and tests them against prior art and interference, eleven quote-checked method cards, a pre-data evaluation checklist, a figure atlas with a tested drawing module and example gallery, a guarded experiment loop, ledger and preflight tools, a push hook that requires a code review of model and analysis code, a harvest skill that collects improvements before each release, and an independent design reviewer; project values come from a per-project binding file.",
       "category": "scientific-research",
       "homepage": "https://github.com/rooftop-Owl/ml-research-harness",
-      "version": "0.6.20"
+      "version": "0.6.21"
     }
   ]
 }
