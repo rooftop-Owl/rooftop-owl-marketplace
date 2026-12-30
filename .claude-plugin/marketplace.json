@@ -61,12 +61,12 @@
       "source": {
         "source": "url",
         "url": "https://github.com/rooftop-Owl/climada-harness.git",
-        "sha": "f58f7f3d8d135c2a7e7a4e77c3c61979cba67847"
+        "sha": "827616df41e3d9cfededa68fe81550f663662e76"
       },
       "description": "Specialized skills for CLIMADA climate risk workflows — hazards, exposures, impacts, visualization, economics, committee governance.",
       "category": "scientific-research",
       "homepage": "https://github.com/rooftop-Owl/climada-harness",
-      "version": "1.3.4"
+      "version": "1.3.5"
     },
     {
       "name": "wrf-chem-agents",
